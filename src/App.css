@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: sans-serif;
+}
+.home {
+  display: flex;
+  min-height: 100vh;
+}
+
+.herobanner,
+.movierow,
+.songrow {
+  border: none;
+}
+
+.herobanner {
+  height: 450px;
+  margin: 20px;
+
+  border-radius: 25px;
+
+  background-image:
+    linear-gradient(
+      to right,
+      rgba(0,0,0,.9),
+      rgba(0,0,0,.3)
+    ),
+    url("YOUR_MOVIE_IMAGE");
+
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  align-items: center;
+
+  padding-left: 60px;
+}
+
+.navbar {
+  height: 70px;
+  background: #292929;
+  margin: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+
+}
+
+.navbar input {
+  width: 60%;
+  padding: 10px;
+  background: #292929;
+  border-radius: 30px;
+  border: 1px  #292929;
+  outline: none;
+  padding: 12px 20px;
+  color:white
+}
+.sidebar {
+  width: 240px;
+  background: #131313;
+  padding: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+.sidebar h1 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.sidebar li:hover {
+  background: #1f2937;
+  transform: translateX(5px);
+  transition: .2s;
+}
+.main-content {
+  flex: 1;
+}
+
+.herobanner {
+  height: 300px;
+  border: 2px solid rgb(117, 107, 107);
+  margin: 20px;
+}
+
+.movierow {
+  height: 300px;
+  border: 2px solid rgb(160, 137, 137);
+  margin: 20px;
+}
+
+.songrow {
+  height: 200px;
+  border: 2px solid rgb(110, 104, 104);
+  margin: 20px;
+}
+
+.miniplayer {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+
+  width: 320px;
+  height: 70px;
+
+  background: #2a2a2a;
+  border-radius: 15px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+@media (max-width: 768px) {
+
+  .home {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+  }
+
+  .herobanner {
+    height: 220px;
+  }
+
+  .movierow,
+  .songrow {
+    height: 180px;
+  }
+
+  .miniplayer {
+    width: 90%;
+    right: 5%;
+    bottom: 10px;
+  }
+}
